@@ -714,6 +714,34 @@
         }
     },
     {
+        "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "隊長為5期生時自己的全能力提升26% "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "隊長為5期生時自己的全能力提升[highlight]35[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "隊長為holoX時自己的分數加成效果19% "
+        }
+    },
+    {
+        "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_passive_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "隊長為holoX時自己的分數加成效果[highlight]25[/highlight]% "
+        }
+    },
+    {
         "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
         "data": {
             "id": "la-generated-live_passive_skill-card-00002-3-nrml-0001-00.1-description",
