@@ -1330,6 +1330,76 @@
         }
     },
     {
+        "id": "la-item-event_badge-marathon_event-relay-005-all-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-all-description",
+            "text": "可兌換活動兌換所（通用）道具的徽章。\n超過有效期限後，將自動轉換為Holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-all-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-all-name",
+            "text": "活動徽章（通用）"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-description",
+            "text": "可兌換活動兌換所（昴）道具的徽章。\n超過有效期限後，將自動轉換為Holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-name",
+            "text": "活動徽章（昴）"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-description",
+            "text": "可兌換活動兌換所（Baelz）道具的徽章。\n超過有效期限後，將自動轉換為Holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-name",
+            "text": "活動徽章（Baelz）"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-description",
+            "text": "可兌換活動兌換所（波爾卡）道具的徽章。\n超過有效期限後，將自動轉換為Holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-name",
+            "text": "活動徽章（波爾卡）"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-description",
+            "text": "可兌換活動兌換所（莉莉華）道具的徽章。\n超過有效期限後，將自動轉換為Holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
+            "text": "活動徽章（莉莉華）"
+        }
+    },
+    {
         "id": "la-item-exchange-holomedal-description",
         "data": {
             "id": "la-item-exchange-holomedal-description",

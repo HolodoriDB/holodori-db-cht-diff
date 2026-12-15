@@ -189,6 +189,41 @@
         }
     },
     {
+        "id": "la-mission_grp-marathon_event-relay-005",
+        "data": {
+            "id": "la-mission_grp-marathon_event-relay-005",
+            "text": "活動任務"
+        }
+    },
+    {
+        "id": "la-mission_grp-marathon_event-relay-005-chapter-01",
+        "data": {
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-01",
+            "text": "活動任務（昴）"
+        }
+    },
+    {
+        "id": "la-mission_grp-marathon_event-relay-005-chapter-02",
+        "data": {
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-02",
+            "text": "活動任務（Baelz）"
+        }
+    },
+    {
+        "id": "la-mission_grp-marathon_event-relay-005-chapter-03",
+        "data": {
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-03",
+            "text": "活動任務（波爾卡）"
+        }
+    },
+    {
+        "id": "la-mission_grp-marathon_event-relay-005-chapter-04",
+        "data": {
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-04",
+            "text": "活動任務（莉莉華）"
+        }
+    },
+    {
         "id": "la-mission_grp-mission_pass-0001-daily",
         "data": {
             "id": "la-mission_grp-mission_pass-0001-daily",

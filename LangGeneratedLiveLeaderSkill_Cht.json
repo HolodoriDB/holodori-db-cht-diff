@@ -371,6 +371,34 @@
         }
     },
     {
+        "id": "la-generated-live_leader_skill-card-00012-5-uniq-0126-00-description",
+        "data": {
+            "id": "la-generated-live_leader_skill-card-00012-5-uniq-0126-00-description",
+            "text": "若編入3名以上[attribute=happy]快樂類型[/attribute]的人物全體成員的技巧提升135% "
+        }
+    },
+    {
+        "id": "la-generated-live_leader_skill-card-00034-5-uniq-0127-00-description",
+        "data": {
+            "id": "la-generated-live_leader_skill-card-00034-5-uniq-0127-00-description",
+            "text": "若編入2名以上5期生全體成員的表現力提升135% "
+        }
+    },
+    {
+        "id": "la-generated-live_leader_skill-card-04012-5-uniq-0129-00-description",
+        "data": {
+            "id": "la-generated-live_leader_skill-card-04012-5-uniq-0129-00-description",
+            "text": "若編入3名以上[attribute=cute]可愛類型[/attribute]的人物全體成員的技巧提升85% 若編入3名以上[attribute=cute]可愛類型[/attribute]的人物全體成員的分數加成效果25%"
+        }
+    },
+    {
+        "id": "la-generated-live_leader_skill-card-06003-5-uniq-0128-00-description",
+        "data": {
+            "id": "la-generated-live_leader_skill-card-06003-5-uniq-0128-00-description",
+            "text": "若編入2名以上[attribute=pure]清純類型[/attribute]的人物全體成員的分數加成效果65% "
+        }
+    },
+    {
         "id": "la-generated-live_leader_skill-card-00002-3-nrml-0001-00-description",
         "data": {
             "id": "la-generated-live_leader_skill-card-00002-3-nrml-0001-00-description",

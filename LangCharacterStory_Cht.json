@@ -84,6 +84,13 @@
         }
     },
     {
+        "id": "la-character_story-chr-00012-002",
+        "data": {
+            "id": "la-character_story-chr-00012-002",
+            "text": "照耀☆聖誕假期"
+        }
+    },
+    {
         "id": "la-character_story-chr-00013-001",
         "data": {
             "id": "la-character_story-chr-00013-001",
@@ -235,6 +242,13 @@
         "data": {
             "id": "la-character_story-chr-00034-001",
             "text": "全力以赴的表演者！！"
+        }
+    },
+    {
+        "id": "la-character_story-chr-00034-002",
+        "data": {
+            "id": "la-character_story-chr-00034-002",
+            "text": "小心翼翼的狐獴，上街去是也"
         }
     },
     {
@@ -427,6 +441,13 @@
         }
     },
     {
+        "id": "la-character_story-chr-04012-002",
+        "data": {
+            "id": "la-character_story-chr-04012-002",
+            "text": "幹勁十足的老鼠的狂熱之夜"
+        }
+    },
+    {
         "id": "la-character_story-chr-04013-001",
         "data": {
             "id": "la-character_story-chr-04013-001",
@@ -487,6 +508,13 @@
         "data": {
             "id": "la-character_story-chr-06003-001",
             "text": "天才！女社長的極限料理☆"
+        }
+    },
+    {
+        "id": "la-character_story-chr-06003-002",
+        "data": {
+            "id": "la-character_story-chr-06003-002",
+            "text": "樂觀的女孩與光輝燦爛的道路"
         }
     },
     {
