@@ -826,6 +826,48 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00001-5-uniq-0101-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00001-5-uniq-0101-00.1-description",
+            "text": "每 26 秒以高機率在 9 秒內分數提升95% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00001-5-uniq-0101-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00001-5-uniq-0101-00.2-description",
+            "text": "每 26 秒以高機率在 9 秒內分數提升[highlight]115[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00013-5-uniq-0102-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00013-5-uniq-0102-00.1-description",
+            "text": "每 20 秒以中機率在 7 秒內分數提升100% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00013-5-uniq-0102-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00013-5-uniq-0102-00.2-description",
+            "text": "每 20 秒以中機率在 7 秒內分數提升[highlight]120[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00039-5-uniq-0103-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00039-5-uniq-0103-00.1-description",
+            "text": "每 22 秒以中機率在 8 秒內分數提升95% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00039-5-uniq-0103-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00039-5-uniq-0103-00.2-description",
+            "text": "每 22 秒以中機率在 8 秒內分數提升[highlight]115[/highlight]% "
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",

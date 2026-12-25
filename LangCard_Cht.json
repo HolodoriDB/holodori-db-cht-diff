@@ -1,5 +1,12 @@
 [
     {
+        "id": "la-card_flavor-00001-5-uniq-0101-00",
+        "data": {
+            "id": "la-card_flavor-00001-5-uniq-0101-00",
+            "text": "攜手奔向夢想"
+        }
+    },
+    {
         "id": "la-card_flavor-00002-5-uniq-0104-00",
         "data": {
             "id": "la-card_flavor-00002-5-uniq-0104-00",
@@ -46,6 +53,13 @@
         "data": {
             "id": "la-card_flavor-00012-5-uniq-0126-00",
             "text": "迴轉☆Ducky Merry-Go-Round"
+        }
+    },
+    {
+        "id": "la-card_flavor-00013-5-uniq-0102-00",
+        "data": {
+            "id": "la-card_flavor-00013-5-uniq-0102-00",
+            "text": "令人心醉的輸心歌姬"
         }
     },
     {
@@ -214,6 +228,13 @@
         "data": {
             "id": "la-card_flavor-00037-5-uniq-0124-00",
             "text": "頭腦靈活的博士與迷戀派對"
+        }
+    },
+    {
+        "id": "la-card_flavor-00039-5-uniq-0103-00",
+        "data": {
+            "id": "la-card_flavor-00039-5-uniq-0103-00",
+            "text": "傳達笑意的繽紛舞步"
         }
     },
     {

@@ -11263,6 +11263,76 @@
         }
     },
     {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+            "text": "過關{0}種類型的Live吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+            "text": "在音波菈牡市場的半週年紀念兌換中兌換{0}次吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+            "text": "遊玩{0}次Live吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+            "text": "遊玩{0}次小遊戲吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+            "text": "消耗小遊戲能量合計{0}吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mission_clear_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mission_clear_count",
+            "text": "完成50個任務吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+            "text": "遊玩{0}次多人Live吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+            "text": "領取{0}次holo成員的贈禮吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+            "text": "獲得{0}個迎接半週年紀念蛋糕吧"
+        }
+    },
+    {
+        "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+        "data": {
+            "id": "la-mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+            "text": "完成{0}次holowork吧"
+        }
+    },
+    {
         "id": "la-mission-event_mission-area03-release-260929-absolute_park_fishing_fish_unique_count",
         "data": {
             "id": "la-mission-event_mission-area03-release-260929-absolute_park_fishing_fish_unique_count",
@@ -12631,6 +12701,181 @@
         "id": "la-mission-missionpass-261201-weekly-increment_work_start_count-name",
         "data": {
             "id": "la-mission-missionpass-261201-weekly-increment_work_start_count-name",
+            "text": "進行{0}次Holowork吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_card_level_up_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_card_level_up_count-name",
+            "text": "強化{0}次成員Lv吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_drop_item_get_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_drop_item_get_count-name",
+            "text": "拾取{0}個隱藏寶箱吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_live_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_live_play_count-name",
+            "text": "遊玩{0}次Live吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_mini_game_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_mini_game_play_count-name",
+            "text": "遊玩{0}次小遊戲吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_multi_live_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_multi_live_play_count-name",
+            "text": "遊玩{0}次多人Live吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_park_present_receive_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_park_present_receive_count-name",
+            "text": "領取{0}次holo成員的贈禮吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_park_quest_clear_count-daily-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_park_quest_clear_count-daily-name",
+            "text": "過關{0}次每日關卡吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-daily-increment_work_start_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-daily-increment_work_start_count-name",
+            "text": "進行{0}次Holowork吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-season-absolute_character_get_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-season-absolute_character_get_count-name",
+            "text": "解鎖{0}名holo成員吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-season-absolute_live_deck_evaluation_value-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-season-absolute_live_deck_evaluation_value-name",
+            "text": "達成隊伍分數{0}吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-season-absolute_player_level-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-season-absolute_player_level-name",
+            "text": "將夢幻Rank提升至{0}吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-season-absolute_skill_tree_release_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-season-absolute_skill_tree_release_count-name",
+            "text": "累計解鎖{0}個Holo成員面板吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-season-increment_live_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-season-increment_live_play_count-name",
+            "text": "遊玩{0}次Live吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-season-increment_mini_game_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-season-increment_mini_game_play_count-name",
+            "text": "遊玩{0}次小遊戲吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_card_level_limit_break_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_card_level_limit_break_count-name",
+            "text": "進行{0}次成員特訓吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_drop_item_get_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_drop_item_get_count-name",
+            "text": "拾取{0}個隱藏寶箱吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-name",
+            "text": "在音波菈牡市場使用Holo金幣兌換{0}次吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_live_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_live_play_count-name",
+            "text": "遊玩{0}次Live吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_live_stamina_consumption-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_live_stamina_consumption-name",
+            "text": "累計消耗Live能量{0}吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_mini_game_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_mini_game_play_count-name",
+            "text": "遊玩{0}次小遊戲吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_mini_game_stamina_consumption-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_mini_game_stamina_consumption-name",
+            "text": "消耗小遊戲能量合計{0}吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_multi_live_play_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_multi_live_play_count-name",
+            "text": "遊玩{0}次多人Live吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_music_creative_chart_live_clear_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_music_creative_chart_live_clear_count-name",
+            "text": "過關{0}次創作譜面的樂曲吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_skill_tree_release_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_skill_tree_release_count-name",
+            "text": "解鎖{0}個Holo成員面板吧"
+        }
+    },
+    {
+        "id": "la-mission-missionpass-270101-weekly-increment_work_start_count-name",
+        "data": {
+            "id": "la-mission-missionpass-270101-weekly-increment_work_start_count-name",
             "text": "進行{0}次Holowork吧"
         }
     },

@@ -528,13 +528,20 @@
         "id": "la-tips-game_screen-creative-chart-7",
         "data": {
             "id": "la-tips-game_screen-creative-chart-7",
-            "text": "<color=#ff3bc8>僅用於視覺呈現，不需要點擊的裝飾音符</color>，可比照長條音符的方式配置喔！\n\n配置前可自由選擇顏色，配置時將套用所選顏色喔！"
+            "text": "可在3個圖層上設置與設定音符等內容喔！\n\n已設置的音符將會依圖層順序前後顯示喔！"
         }
     },
     {
         "id": "la-tips-game_screen-creative-chart-8",
         "data": {
             "id": "la-tips-game_screen-creative-chart-8",
+            "text": "<color=#ff3bc8>僅用於視覺呈現，不需要點擊的裝飾音符</color>，可比照長條音符的方式設置喔！\n\n設置前可自由選擇喜歡的顏色，設置時將套用所選顏色喔！\n也可透過漸層設定，套用雙色漸層或調整透明度喔！"
+        }
+    },
+    {
+        "id": "la-tips-game_screen-creative-chart-9",
+        "data": {
+            "id": "la-tips-game_screen-creative-chart-9",
             "text": "<color=#ff3bc8>點選齒輪圖示，即可調整編輯器畫面的各項設定</color>喔！\n\n更多有關編輯器功能的詳細介紹，請參閱右上方的「遊玩方式」！"
         }
     },
@@ -1015,6 +1022,27 @@
         }
     },
     {
+        "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+            "text": "可設定連線狀態的顯示顏色為「三色」或「白色」。\n「三色」：顯示顏色將依連線狀態而異。\n「白色」：無論連線狀態如何，一律顯示白色。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+            "text": "可設定開啟或關閉連線狀態顯示。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+            "text": "可設定連線狀態的顯示位置為「中央」或「右上方」。"
+        }
+    },
+    {
         "id": "la-tips-hint-live_card_leveling-description-1",
         "data": {
             "id": "la-tips-hint-live_card_leveling-description-1",
@@ -1061,6 +1089,13 @@
         "data": {
             "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-description-1",
             "text": "勾選核取方塊後，配對對象將包含允許自動遊玩的玩家。\n取消勾選後，配對對象將僅限於未允許自動遊玩的玩家。\n\n此設定會套用於所有模式和包含私人房間在內的配對。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_auto_retry-description",
+        "data": {
+            "id": "la-tips-hint-live_option_auto_retry-description",
+            "text": "開啟此功能後，當符合設定條件時，即使樂曲尚未結束，也會自動重新挑戰Live。\n可在「重新挑戰條件」設定條件。\n\n【重新挑戰條件】\n生命值0：生命值歸零時，將會自動重新挑戰。\nGOOD以下：判定為GOOD以下時，將會自動重新挑戰。\nGREAT以下：判定為GREAT以下時，將會自動重新挑戰。\n技術達成率低於個人最佳數值：技術達成率低於個人最佳數值時，將會自動重新挑戰。\n技術達成率低於設定值：技術達成率低於設定值時，將會自動重新挑戰。\n\n※若已開啟自動重新挑戰設定，即使設定「生命值0」以外的重新挑戰條件，當生命值歸零時，仍會自動重新挑戰。"
         }
     },
     {
@@ -1141,6 +1176,20 @@
         }
     },
     {
+        "id": "la-tips-hint-live_option_detail_pause_button-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_pause_button-description",
+            "text": "開啟PAUSE畫面的操作方式，可設定為點擊或長按暫停鍵。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+            "text": "※高階玩家設定\n\n可設定是否在節奏遊戲中及一般結算畫面，顯示PERFECT+判定。\nPERFECT+的判定時機比PERFECT更精準，但一般分數與PERFECT相同。"
+        }
+    },
+    {
         "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
         "data": {
             "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
@@ -1173,6 +1222,13 @@
         "data": {
             "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-description-1",
             "text": "可在PERFECT等判定文字上方，顯示當前發動技能的分數加成效果。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+            "text": "可設定是否顯示重新挑戰時的樂曲開始動畫。"
         }
     },
     {
@@ -1222,6 +1278,20 @@
         "data": {
             "id": "la-tips-hint-live_option_detail_tap_vibration-description-1",
             "text": "可設定點擊時裝置的震動強弱。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+            "text": "※高階玩家設定\n\n若已開啟PERFECT+設定，即可設定是否要在節奏遊戲中顯示技術達成率。\n技術達成率是僅根據節奏遊戲的判定結果所結算的技術分數，占總分的比例計算出的數值，若所有判定皆為PERFECT+，則技術達成率為100.000%。\n技術分數不受隊伍編組影響，僅依獲得更高的判定等級提高分數。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+            "text": "※高階玩家設定\n\n可設定是否顯示正確的音符判定時機與點擊時機的時間差（毫秒）。"
         }
     },
     {
@@ -1470,6 +1540,62 @@
         }
     },
     {
+        "id": "la-tips-hint-live_versus_mode_select-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_mode_select-description",
+            "text": "可選擇歡樂大對決的對戰規則。\n進行配對後仍可變更所選規則。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_player_list-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_player_list-description",
+            "text": "可設定是否在畫面左上方顯示所有玩家的名稱與分數。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_ranking_header-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_ranking_header-description",
+            "text": "可設定是否在畫面上方顯示個人排名。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+            "text": "可選擇個人排名在軌道上顯示的形式為「維持顯示」、「僅限變更時」或「OFF」。\n\n「維持顯示」：持續顯示個人排名。\n「僅限變更時」：僅於排名變更時顯示。\n「OFF」：個人排名不顯示於軌道上。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_score_difference-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_score_difference-description",
+            "text": "可選擇要在「判定上方」、「右上方」或「OFF」顯示個人分數與前後排名的玩家之間的分數差距。\n\n「判定上方」：顯示於音符判定的上方。\n「右上方」：顯示於畫面右上方。\n「OFF」：不顯示與其他玩家的分數差距。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_score_lane-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_score_lane-description",
+            "text": "可設定是否在軌道上顯示個人分數。\n顯示的分數將依規則而異。\n\n分數：「對戰分數」\n休閒技術：「休閒技術達成率」\n技術：「技術達成率」\nMISS計數：「MISS次數」\n生存：「剩餘生命值」"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_room_setting-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_room_setting-description",
+            "text": "可變更歡樂大對決房間的設定。\n進行配對後仍可變更設定。\n\n譜面模式\n可選擇遊玩「官方譜面」或「創作譜面」。\n\n選擇樂曲\n可設定要以「全員」、「房主」或「隨機」的形式選擇樂曲。\n「全員」：從每位玩家各自選擇的樂曲中抽選。\n「房主」：由房主選擇樂曲。\n「隨機」：隨機抽選樂曲。\n\n選擇難易度\n可設定要以「全員」或「房主」的形式選擇樂曲難易度。\n「全員」：每位玩家皆可自由選擇難易度。\n「房主」：由房主選擇難易度。"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_user_setting-description",
+        "data": {
+            "id": "la-tips-hint-live_versus_user_setting-description",
+            "text": "可變更遊玩歡樂大對決房間時的選項設定。\n進行配對後仍可變更設定。"
+        }
+    },
+    {
         "id": "la-tips-hint-marathon_area-description-1",
         "data": {
             "id": "la-tips-hint-marathon_area-description-1",
@@ -1712,6 +1838,27 @@
         "data": {
             "id": "la-tips-live-description-1",
             "text": "隊伍中<color=#ff3bc8>可編入1名隊長與5名成員</color>喔！\n\n隊長的服裝技能與成員的能力、技能等將會影響隊伍分數喔！"
+        }
+    },
+    {
+        "id": "la-tips-live_practice--description-1",
+        "data": {
+            "id": "la-tips-live_practice--description-1",
+            "text": "在練習模式中，<color=#ff3bc8>即使生命值歸零，仍可遊玩至Live結束</color>喔！\n\n※練習模式不會消耗Live能量，也不會儲存與套用練習模式中的遊玩紀錄。"
+        }
+    },
+    {
+        "id": "la-tips-live_practice--description-2",
+        "data": {
+            "id": "la-tips-live_practice--description-2",
+            "text": "按下暫停鍵，即可使用各項實用功能喔！\n\n除了可設定<color=#ff3bc8>AUTO遊玩開啟/關閉與倒退、快進</color>以外，還可設定<color=#ff3bc8>旗標（起點與終點）</color>，反覆練習指定段落喔！"
+        }
+    },
+    {
+        "id": "la-tips-live_practice--description-3",
+        "data": {
+            "id": "la-tips-live_practice--description-3",
+            "text": "也可<color=#ff3bc8>設定倍速</color>，調整播放速度慢慢練習喔！\n\n若開啟<color=#ff3bc8>輸入顯示</color>，即可在畫面上顯示點擊與長按的位置喔！"
         }
     },
     {

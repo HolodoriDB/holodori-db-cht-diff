@@ -143,7 +143,7 @@
         "id": "la-help_category-faq-game-2-text",
         "data": {
             "id": "la-help_category-faq-game-2-text",
-            "text": "通過創建房間，即可與好友一起玩小遊戲。\n\n▼創建房間步驟\n［夢幻樂園］→［遊戲］→［前往多人遊玩］→［多人遊戲（與幸運連線内的holo成員對話）］→［創建房間］\n\n創建房間後，選擇要玩的小遊戲即會顯示房間ID。\n進入房間需要房間ID，請告知好友。\n※好友也必須解鎖該小遊戲才能參加。若未解鎖則無法參加。\n\n▼進入房間步驟\n［夢幻樂園］→［遊戲］→［前往多人遊玩］→［多人遊戲（與幸運連線内的holo成員對話）］→［進入房間］"
+            "text": "通過創建房間，即可與好友一起玩小遊戲。\n\n▼創建房間步驟\n［夢幻樂園］→［遊戲］→［前往多人遊玩］→［多人遊戲（與幸運連線内的holo成員對話）］→［創建房間］\n\n創建房間後，選擇要玩的小遊戲即會顯示房間ID。\n進入房間需要房間ID，請告知好友。\n\n▼進入房間步驟\n［夢幻樂園］→［遊戲］→［前往多人遊玩］→［多人遊戲（與幸運連線内的holo成員對話）］→［進入房間］"
         }
     },
     {
@@ -199,7 +199,7 @@
         "id": "la-help_category-faq-live-4-text",
         "data": {
             "id": "la-help_category-faq-live-4-text",
-            "text": "開啟顯示SLOW、FAST功能後，點擊音符時，若判定有快慢差，將會顯示「SLOW(慢)」或「FAST(快)」。\n\nSLOW、FAST總數將會顯示於成績結算畫面。\n\n可透過［選單］→［其他］→［Live選項］→［詳細設定］→［顯示指引］→［顯示SLOW、FAST］的步驟，切換開啟與關閉顯示SLOW、FAST。"
+            "text": "將FAST/SLOW顯示功能設定為「PERFECT以下」或者是「GREAT以下」後，點擊音符時，若判定有快慢差，將會顯示「FAST(快)」或「SLOW(慢)」。\n\nFAST/SLOW總數將會顯示於成績結算畫面。\n\n可透過［選單］→［其他］→［Live選項］→［詳細設定］→［顯示指引］→［FAST/SLOW顯示］中，進行PERFECT以下/GREAT/OFF的切換。"
         }
     },
     {
@@ -255,7 +255,7 @@
         "id": "la-help_category-faq-others-2-text",
         "data": {
             "id": "la-help_category-faq-others-2-text",
-            "text": "為確保能順暢體驗本服務，建議您使用符合建議配備的裝置遊玩。\n此外，我們也提供了最低系統需求供您參考，但若裝置未符合建議配備，部分功能或動畫可能會出現運作不穩定的情況，或無法獲得良好的遊玩體驗。\n若未符合建議配備的條件，可能發生無法安裝App或無法正常運作的情況，敬請見諒。\n\n■建議配備\n▼iOS\n建議作業系統：iOS 16及其以上版本\n 建議裝置規格：記憶體（RAM）6GB及其以上（iPhone14及其以上）\n\n▼iPadOS\n建議作業系統：iPadOS16及其以上版本\n 建議裝置規格：記憶體（RAM）6GB及其以上\n\n▼Android\n建議作業系統：Android11及其以上版本\n建議裝置規格：記憶體（RAM）6GB及其以上、CPU Snapdragon 8 Gen 1及其以上。\n\n▼Steam\n作業系統：Windows®  11 64-bit\n處理器：AMD Ryzen™ 5 3500 / Intel® Core™ i5-9400\n記憶體：8GB\n顯示卡：Radeon™  RX 580 Graphics / NVIDIA® GeForce® GTX 1060\n\n【最低系統需求】\n▼iOS\nOS：iOS16及其以上\n裝置：RAM 4GB及其以上（iPhone11以上）\n\n▼iPadOS\nOS：iPad16及其以上\n裝置：RAM 4GB及其以上\n\n▼Android\nOS：Android11及其以上\n裝置：RAM 4GB及其以上、Snapdragon 855及其以上\n\n▼Steam\nOS：Windows®  10 64-bit\n處理器：AMD Ryzen™ 3 1200 / Intel® Core™ i5-4430\n記憶體：8GB\n顯示卡：Radeon™  RX 370 Graphics / NVIDIA® GeForce® GTX 950\n\n※最低系統需求僅可啟動遊戲並進行基本遊玩。\n※不保證可獲得良好的遊玩體驗。\n※以上為截至2026年7月的系統需求。因應未來更新，建議配備及最低系統需求可能有所調整。"
+            "text": "為確保能順暢體驗本服務，建議您使用符合建議配備的裝置遊玩。\n此外，我們也提供了最低系統需求供您參考，但若裝置未符合建議配備，部分功能或動畫可能會出現運作不穩定的情況，或無法獲得良好的遊玩體驗。\n若未符合建議配備的條件，可能發生無法安裝App或無法正常運作的情況，敬請見諒。\n\n■建議配備\n▼iOS\n建議作業系統：iOS 16及其以上版本\n 建議裝置規格：記憶體（RAM）6GB及其以上（iPhone14及其以上）\n\n▼iPadOS\n建議作業系統：iPadOS16及其以上版本\n 建議裝置規格：記憶體（RAM）6GB及其以上\n\n▼Android\n建議作業系統：Android11及其以上版本\n建議裝置規格：記憶體（RAM）6GB及其以上、CPU Snapdragon 8 Gen 1及其以上。\n\n▼Steam\n作業系統：Windows®  11 64-bit\n處理器：AMD Ryzen™ 5 3500 / Intel® Core™ i5-9400\n記憶體：8GB\n顯示卡：Radeon™  RX 580 Graphics / NVIDIA® GeForce® GTX 1060\n\n【最低系統需求】\n▼iOS\nOS：iOS16及其以上\n裝置：記憶體（RAM） 4GB及其以上（iPhone11以上）\n\n▼iPadOS\nOS：iPad16及其以上\n裝置：記憶體（RAM） 4GB及其以上\n\n▼Android\nOS：Android11及其以上\n裝置：記憶體（RAM） 4GB及其以上、Snapdragon 855及其以上\n\n▼Steam\nOS： Windows®  11 64-bit\n處理器：AMD Ryzen 3 2200G 及其以上/Intel Core i3-8100 及其以上\n記憶體：8G\n顯示卡：Radeon RX 470/GTX 970\n\n※最低系統需求僅可啟動遊戲並進行基本遊玩。\n※不保證可獲得良好的遊玩體驗。\n※以上為截至2026年7月的系統需求。因應未來更新，建議配備及最低系統需求可能有所調整。"
         }
     },
     {
@@ -745,83 +745,97 @@
         "id": "la-help_category-help-creative-chart-10-text",
         "data": {
             "id": "la-help_category-help-creative-chart-10-text",
-            "text": "點擊「▶」，即可播放製作中的譜面。\n播放方式可以從「播放進度條移動」、「譜面移動」、「不捲動」中選擇。\n\n此外，點擊「l◀」可以從開頭播放，點擊黃色旗標，則可以從譜面指定位置（Cue）開始播放。\n可點擊兩次編輯器右側的小節線編號區域，對Cue進行設定。"
+            "text": "▼推定難易度\n會依據音符密度顯示推定難易度（Lv）。\n推定難易度達30以上時，統一顯示為Lv30+。\n儲存譜面時，製作者可以自行設定譜面的Lv作為參考Lv。\n\n▼統計資訊\n點擊推定難易度的［i］按鈕，將顯示當前製作譜面的統計資訊。\n可以查看當前製作譜面中的音符數量及總Combo數。\n此外，也可透過全螢幕檢視方式，查看整體譜面的音符配置資訊。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-10-title",
         "data": {
             "id": "la-help_category-help-creative-chart-10-title",
-            "text": "關於譜面製作「播放設定」"
+            "text": "關於譜面製作「推定難易度與統計資訊」"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-11-text",
         "data": {
             "id": "la-help_category-help-creative-chart-11-text",
-            "text": "可以貼上官方提供的譜面，或自行製作的譜面範本。\n\n自己製作的譜面最多可新增30個自訂範本。\n使用選擇工具選取音符後，從選項中選擇「設為範本」即可新增。\n\n此外，可通過長按編輯器畫面，貼上各種範本或刪除自訂範本。"
+            "text": "點擊「▶」，即可播放製作中的譜面。\n播放方式可以從「播放進度條移動」、「譜面移動」、「不捲動」中選擇。\n\n此外，點擊「l◀」可以從開頭播放，點擊黃色旗標，則可以從譜面指定位置（Cue）開始播放。\n可點擊兩次編輯器右側的小節線編號區域，對Cue進行設定。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-11-title",
         "data": {
             "id": "la-help_category-help-creative-chart-11-title",
-            "text": "關於譜面製作「範本」"
+            "text": "關於譜面製作「播放設定」"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-12-text",
         "data": {
             "id": "la-help_category-help-creative-chart-12-text",
-            "text": "長按編輯器畫面並設定音符速度倍率，即可變更譜面特定範圍內的音符速度。\n\n例如，可暫時放慢速度，或模擬譜面彷彿短暫停止的視覺效果等。"
+            "text": "可以貼上官方提供的譜面，或自行製作的譜面範本。\n\n自己製作的譜面最多可新增30個自訂範本。\n使用選擇工具選取音符後，從選項中選擇「設為範本」即可新增。\n\n此外，可通過長按編輯器畫面，貼上各種範本或刪除自訂範本。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-12-title",
         "data": {
             "id": "la-help_category-help-creative-chart-12-title",
-            "text": "關於譜面製作「音符速度倍率」"
+            "text": "關於譜面製作「範本」"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-13-text",
         "data": {
             "id": "la-help_category-help-creative-chart-13-text",
-            "text": "點選齒輪圖示，即可調整譜面製作過程中的相關設定。\n\n▼樂曲音量\n可調整製作畫面的樂曲播放音量。\n\n▼音符音效音量\n可調整設置音符時的音效音量。\n\n▼音符高度\n可調整製作畫面的音符高度。\n\n▼顯示音符裝飾外框\n可設定製作畫面的顯示音符裝飾外框。\n\n▼顯示參考譜面\n可設定開啟或關閉顯示參考譜面。\n開啟時，參考譜面將以淡色顯示於中央的譜面製作區域。\n\n▼自動儲存\n可設定開啟或關閉製作畫面的自動儲存功能。\n※若譜面無法儲存與公開，例如未設置任何音符，將不會進行自動儲存，請務必留意。\n\n▼BGM\n可設定開啟或關閉製作畫面的專用BGM。"
+            "text": "長按編輯器畫面並設定音符速度倍率，即可變更譜面特定範圍內的音符速度。\n\n例如，可暫時放慢速度，或模擬譜面彷彿短暫停止的視覺效果等。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-13-title",
         "data": {
             "id": "la-help_category-help-creative-chart-13-title",
-            "text": "關於譜面製作「其他設定」"
+            "text": "關於譜面製作「音符速度倍率」"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-14-text",
         "data": {
             "id": "la-help_category-help-creative-chart-14-text",
-            "text": "可以透過［▶ PLAY］體驗遊玩。\n除了手動操作之外，體驗遊玩也可以使用AUTO遊玩。\n此外，可以從樂曲開頭或設定的Cue位置開始遊玩。"
+            "text": "點選齒輪圖示，即可調整譜面製作過程中的相關設定。\n\n▼樂曲音量\n可調整製作畫面的樂曲播放音量。\n\n▼音符音效音量\n可調整設置音符時的音效音量。\n\n▼音符高度\n可調整製作畫面的音符高度。\n\n▼編輯軌道寬度\n可調整編輯時的軌道寬度。\n※部分裝置可能因螢幕尺寸與長寬比限制而無法設定。可調整範圍亦有所不同。\n\n▼24分割軌道\n可將音符設置在分成24個區段的軌道上。\n※1/24尺寸僅能設置裝飾音符與傷害音符。\n\n▼顯示音符裝飾外框\n可設定製作畫面的顯示音符裝飾外框。\n\n▼顯示參考譜面\n可設定開啟或關閉顯示參考譜面。\n開啟時，參考譜面將以淡色顯示於中央的譜面製作區域。\n\n▼自動儲存\n可設定開啟或關閉製作畫面的自動儲存功能。\n※若譜面處於無法儲存或公開的狀態，例如未設置任何音符等，將不會進行自動儲存，請務必留意。\n\n▼BGM\n可設定開啟或關閉製作畫面的專用BGM。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-14-title",
         "data": {
             "id": "la-help_category-help-creative-chart-14-title",
-            "text": "關於譜面製作「體驗遊玩」"
+            "text": "關於譜面製作「其他設定」"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-15-text",
         "data": {
             "id": "la-help_category-help-creative-chart-15-text",
-            "text": "可以在「檔案」中儲存或公開已製作譜面。\n請注意，若僅儲存，譜面不會被公開。\n需要設定標題、縮圖及譜面難度等資訊後，才可以進行公開。\n已公開的譜面，需稍候一段時間才會顯示於「最新」、「熱門」一覽。\n\n▼標題\n可以為已製作譜面設定標題。\n\n▼難易度Lv\n可以設定譜面的難度。\n\n▼縮圖\n可以透過截取譜面中的部分畫面設定縮圖。\n\n▼標籤\n可以從「適合新手」「適合高階玩家」「經典」「趣味」「自由繪圖」「徵求挑戰者」中設定最多2項標籤。\n\n▼類型\n若有配置傷害音符，或3個以上的同時按壓音符時，系統會自動設定各自對應的類型。\n\n▼遊玩公開範圍\n可以設定已製作譜面的遊玩範圍，包含「全公開」「好友」「已知譜面ID的玩家」「非公開」。\n\n▼譜面引用範圍\n可以設定已製作譜面的引用範圍，包含「全公開」「好友」「已知譜面ID的玩家」「非公開」。"
+            "text": "可以透過［▶ PLAY］體驗遊玩。\n除了手動操作之外，體驗遊玩也可以使用AUTO遊玩。\n此外，可以從樂曲開頭或設定的Cue位置開始遊玩。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-15-title",
         "data": {
             "id": "la-help_category-help-creative-chart-15-title",
+            "text": "關於譜面製作「體驗遊玩」"
+        }
+    },
+    {
+        "id": "la-help_category-help-creative-chart-16-text",
+        "data": {
+            "id": "la-help_category-help-creative-chart-16-text",
+            "text": "可以透過「檔案」儲存或公開已製作譜面。\n請注意，若僅儲存，譜面不會被公開。\n需要設定標題、縮圖及譜面難度等資訊後，才可以進行公開。\n已公開的譜面，需稍候一段時間才會顯示於「最新」、「熱門」一覽。\n\n▼標題\n可以為已製作譜面設定標題。\n\n▼備註\n可以為已製作譜面添加備註。\n\n▼難易度Lv\n可以設定譜面的難度。\n\n▼縮圖\n可以透過截取譜面中的部分畫面設定縮圖。\n\n▼標籤\n可以從「適合新手」「適合高階玩家」「經典」「趣味」「自由繪圖」「徵求挑戰者」中設定最多2項標籤。\n\n▼類型\n若有設置傷害音符，或3個以上的同時按壓音符時，系統會自動設定各自對應的類型。\n\n▼遊玩公開範圍\n可以設定已製作譜面的遊玩公開範圍，包含「全公開」「好友」「已知譜面ID的玩家」「非公開」。\n\n▼譜面引用範圍\n可以設定已製作譜面的引用權限，包含「全公開」「好友」「已知譜面ID的玩家」「非公開」。"
+        }
+    },
+    {
+        "id": "la-help_category-help-creative-chart-16-title",
+        "data": {
+            "id": "la-help_category-help-creative-chart-16-title",
             "text": "關於譜面製作「公開方式」"
         }
     },
@@ -885,7 +899,7 @@
         "id": "la-help_category-help-creative-chart-6-text",
         "data": {
             "id": "la-help_category-help-creative-chart-6-text",
-            "text": "▼一般音符\n可以放置一般音符。\n\n▼重音音符\n可以放置較容易出現PERFECT判定，且具特殊點擊音效的黃色重音音符。\n\n選取重音音符後，點擊已配置的一般音符，可變更為重音音符；點擊重音音符，則可變更為一般音符。\n點擊長條音符，可變更為重音長條音符；點擊重音長條音符，則可變更為長條音符。\n點擊滑動音符，可變更為重音滑動音符；點擊重音滑動音符，則可變更為滑動音符。\n\n▼滑動音符\n可以放置滑動音符。\n\n選取滑動音符後，點擊已配置的一般音符，可變更為滑動音符；點擊滑動音符，則可變更為一般音符。\n點擊長條音符，可將其末端變更為滑動音符；點擊末端為滑動音符的長條音符末端，則可變更為一般長條音符。\n點擊重音音符，可變更為重音滑動音符；點擊重音滑動音符，則可變更為重音音符。\n\n▼長條音符\n可以放置長條音符。\n※詳情請參閱「關於譜面製作「長條音符與中間音符」」說明。\n\n▼中間音符\n可以在長條音符的起點與終點之間放置中間音符。\n※詳情請參閱「關於譜面製作「長條音符與中間音符」」說明。\n\n▼裝飾音符\n可以放置僅用於視覺呈現，不需要點擊的裝飾音符。\n可以和長條音符一樣進行放置。\n此外，裝飾音符還可以變換顏色。\n\n▼傷害音符\n可以放置觸碰後會中斷Combo並減少生命值的傷害音符。"
+            "text": "▼一般音符\n可以設置一般音符。\n\n▼重音音符\n可以設置較容易出現PERFECT判定，且具特殊點擊音效的黃色重音音符。\n\n選取重音音符後，點擊已設置的一般音符，可變更為重音音符；點擊重音音符，則可變更為一般音符。\n點擊長條音符，可變更為重音長條音符；點擊重音長條音符，則可變更為長條音符。\n點擊滑動音符，可變更為重音滑動音符；點擊重音滑動音符，則可變更為滑動音符。\n\n▼滑動音符\n可以設置滑動音符。\n\n選取滑動音符後，點擊已設置的一般音符，可變更為滑動音符；點擊滑動音符，則可變更為一般音符。\n點擊長條音符，可將其末端變更為滑動音符；點擊末端為滑動音符的長條音符末端，則可變更為一般長條音符。\n點擊重音音符，可變更為重音滑動音符；點擊重音滑動音符，則可變更為重音音符。\n　　\n▼長條音符\n可以設置長條音符。\n※詳情請參閱「譜面製作『長條音符與中間音符』」說明。\n\n▼中間音符\n可以在長條音符的起點與終點之間設置中間音符。\n※詳情請參閱「譜面製作『長條音符與中間音符』」說明。\n\n▼裝飾音符\n可以設置僅用於視覺呈現，不需要點擊的裝飾音符。\n可以和長條音符一樣進行設置。\n裝飾音符不僅可變換顏色，還可設定漸層效果。\n也可透過選項中的「向左收合」、「向中央收合」與「向右收合」三種模式調整裝飾音符的寬度。\n\n▼傷害音符\n可以設置觸碰後會中斷Combo並減少生命值的傷害音符。"
         }
     },
     {
@@ -913,28 +927,28 @@
         "id": "la-help_category-help-creative-chart-8-text",
         "data": {
             "id": "la-help_category-help-creative-chart-8-text",
-            "text": "使用選擇工具選取音符後，可以開啟該音符的選項。\n在選項中，可以對音符進行複製或剪下操作。\n此外，也能將選取的多個音符儲存為範本，或進行左右、上下翻轉等操作。\n\n只需要長按編輯器畫面就可以貼上，或者鏡像貼上已複製或剪下的音符。"
+            "text": "可在3個圖層上設置與設定音符等內容。\n已設置的音符將會依圖層順序前後顯示，並可依各圖層分別設定捲動速度。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-8-title",
         "data": {
             "id": "la-help_category-help-creative-chart-8-title",
-            "text": "關於譜面製作「選項」"
+            "text": "關於譜面製作「圖層」"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-9-text",
         "data": {
             "id": "la-help_category-help-creative-chart-9-text",
-            "text": "▼推定難易度\n會依據音符密度顯示推定難易度（Lv）。\n推定難易度達30以上時，統一顯示為Lv30+。\n儲存譜面時，製作者可以自行設定譜面的Lv作為參考Lv。\n\n▼統計資訊\n點擊推定難易度的［i］按鈕，將顯示當前製作譜面的統計資訊。\n可以查看當前製作譜面中的音符數量及總Combo數。\n此外，也可透過全螢幕檢視方式，查看整體譜面的音符配置資訊。"
+            "text": "使用選擇工具選取音符後，可以開啟該音符的選項。\n在選項中，可以對音符進行複製或剪下操作。\n此外，也能將選取的多個音符儲存為範本，或進行左右、上下翻轉等操作。\n\n只需要長按編輯器畫面就可以貼上，或者鏡像貼上已複製或剪下的音符。"
         }
     },
     {
         "id": "la-help_category-help-creative-chart-9-title",
         "data": {
             "id": "la-help_category-help-creative-chart-9-title",
-            "text": "關於譜面製作「推定難易度與統計資訊」"
+            "text": "關於譜面製作「選項」"
         }
     },
     {
@@ -963,6 +977,20 @@
         "data": {
             "id": "la-help_category-help-exchange-2-title",
             "text": "關於電玩巨蛋城硬幣兌換所"
+        }
+    },
+    {
+        "id": "la-help_category-help-exchange-3-text",
+        "data": {
+            "id": "la-help_category-help-exchange-3-text",
+            "text": "在一條VIP會所中，可使用汽水泡泡硬幣交換各式各樣的道具。\n也可以將小遊戲能量變換為汽水泡泡硬幣。\n\n另外，消費汽水泡泡硬幣可以將持有的特訓道具變更為其他顏色\n"
+        }
+    },
+    {
+        "id": "la-help_category-help-exchange-3-title",
+        "data": {
+            "id": "la-help_category-help-exchange-3-title",
+            "text": "關於一條VIP會所"
         }
     },
     {
@@ -1022,6 +1050,20 @@
         }
     },
     {
+        "id": "la-help_category-help-game-10-text",
+        "data": {
+            "id": "la-help_category-help-game-10-text",
+            "text": "漂漂大亂鬥是操作移動方式各不相同的holo成員，設法讓對方隊長落水的小遊戲。\n讓對方隊長落水，或讓我方隊長衝鋒陷陣即可獲勝。\n\n可依勝負結果獲得獎勵。\n分「單人遊玩」與「多人遊玩」兩種遊玩模式。\n在「多人遊玩」模式中，最多可2人同遊。\n\n請點選漂漂大亂鬥主畫面中的［？］查看遊戲規則等詳情。\n\n▼監修\n漂漂大亂鬥採用「動物將棋」的遊戲規則。\n「動物將棋」遊戲設計及本遊戲監修：北尾まどか"
+        }
+    },
+    {
+        "id": "la-help_category-help-game-10-title",
+        "data": {
+            "id": "la-help_category-help-game-10-title",
+            "text": "關於漂漂大亂鬥"
+        }
+    },
+    {
         "id": "la-help_category-help-game-2-text",
         "data": {
             "id": "la-help_category-help-game-2-text",
@@ -1039,98 +1081,98 @@
         "id": "la-help_category-help-game-3-text",
         "data": {
             "id": "la-help_category-help-game-3-text",
-            "text": "蹦蹦大跳繩是要避免被旋轉的大跳繩絆到，持續累積跳躍次數的小遊戲。\n在多人遊玩模式中，最多可5名玩家同遊。\n\n請點選蹦蹦大跳繩主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "即使尚未滿足各小遊戲的解鎖條件，仍可遊玩體驗版。\n\n遊玩體驗版不會消耗小遊戲能量。\n在體驗版中解鎖的MODE，也會沿用至正式版。\n\n▼注意事項\n・無法獲得獎勵。\n・沒有分數紀錄。\n・不計入排名。\n・與排名和結果相關的成就無法達成。\n例）\n極限跑道的第1名次數\n撲克屋的第1名次數\n撲克屋同色3張牌型成立次數\n被發動撲克屋的次數"
         }
     },
     {
         "id": "la-help_category-help-game-3-title",
         "data": {
             "id": "la-help_category-help-game-3-title",
-            "text": "關於蹦蹦大跳繩"
+            "text": "關於體驗版"
         }
     },
     {
         "id": "la-help_category-help-game-4-text",
         "data": {
             "id": "la-help_category-help-game-4-text",
-            "text": "食材妙廚房是在限定時間內，收集指定食材完成料理的益智遊戲。\n僅支援單人遊玩。\n\n請點選食材妙廚房主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "蹦蹦大跳繩是要避免被旋轉的大跳繩絆到，持續累積跳躍次數的小遊戲。\n在多人遊玩模式中，最多可5名玩家同遊。\n\n請點選蹦蹦大跳繩主畫面中的［？］查看遊戲規則等詳情。"
         }
     },
     {
         "id": "la-help_category-help-game-4-title",
         "data": {
             "id": "la-help_category-help-game-4-title",
-            "text": "關於食材妙廚房"
+            "text": "關於蹦蹦大跳繩"
         }
     },
     {
         "id": "la-help_category-help-game-5-text",
         "data": {
             "id": "la-help_category-help-game-5-text",
-            "text": "極限跑道是最多可支援16名玩家同時參與的障礙競速遊戲。\n僅支援多人遊玩。\n\n請點選極限跑道主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "食材妙廚房是在限定時間內，收集指定食材完成料理的益智遊戲。\n僅支援單人遊玩。\n\n請點選食材妙廚房主畫面中的［？］查看遊戲規則等詳情。"
         }
     },
     {
         "id": "la-help_category-help-game-5-title",
         "data": {
             "id": "la-help_category-help-game-5-title",
-            "text": "關於極限跑道"
+            "text": "關於食材妙廚房"
         }
     },
     {
         "id": "la-help_category-help-game-6-text",
         "data": {
             "id": "la-help_category-help-game-6-text",
-            "text": "撲克屋！是可4人同遊的卡牌遊戲。\n可使用手牌組成牌型，並根據完成的牌型賺取硬幣。\n\n請點選撲克屋！主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "極限跑道是最多可支援16名玩家同時參與的障礙競速遊戲。\n僅支援多人遊玩。\n\n請點選極限跑道主畫面中的［？］查看遊戲規則等詳情。"
         }
     },
     {
         "id": "la-help_category-help-game-6-title",
         "data": {
             "id": "la-help_category-help-game-6-title",
-            "text": "關於撲克屋！"
+            "text": "關於極限跑道"
         }
     },
     {
         "id": "la-help_category-help-game-7-text",
         "data": {
             "id": "la-help_category-help-game-7-text",
-            "text": "夜色追逐戰是由惡作劇組與巡邏小隊分組對抗的鬼抓人小遊戲。\n惡作劇組需避開巡邏小隊的追捕，開放指定數量的設施，即可獲勝。巡邏小隊則需在時限內守住設施不被開放，或成功逮捕所有惡作劇組成員，即可獲勝。\n無論勝負，皆可依分數獲得獎勵。\n\n此遊戲僅支援「多人遊玩」，最多可10人同遊。\n\n請點選夜色追逐戰主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "撲克屋！是可4人同遊的卡牌遊戲。\n可使用手牌組成牌型，並根據完成的牌型賺取硬幣。\n\n請點選撲克屋！主畫面中的［？］查看遊戲規則等詳情。"
         }
     },
     {
         "id": "la-help_category-help-game-7-title",
         "data": {
             "id": "la-help_category-help-game-7-title",
-            "text": "關於夜色追逐戰"
+            "text": "關於撲克屋！"
         }
     },
     {
         "id": "la-help_category-help-game-8-text",
         "data": {
             "id": "la-help_category-help-game-8-text",
-            "text": "水花飛球是分成3隊，每隊3人，操控快艇將球射入對手球門的水上小遊戲。\n任一隊伍達到指定分數、分數歸零或限定時間歸零，遊戲即結束。\n可依隊伍排名與個人成績獲得獎勵。\n此遊戲僅支援「多人遊玩」，最多可9人同遊。\n\n請點選水花飛球主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "夜色追逐戰是由惡作劇組與巡邏小隊分組對抗的鬼抓人小遊戲。\n惡作劇組需避開巡邏小隊的追捕，開放指定數量的設施，即可獲勝。巡邏小隊則需在時限內守住設施不被開放，或成功逮捕所有惡作劇組成員，即可獲勝。\n無論勝負，皆可依分數獲得獎勵。\n\n此遊戲僅支援「多人遊玩」，最多可10人同遊。\n\n請點選夜色追逐戰主畫面中的［？］查看遊戲規則等詳情。"
         }
     },
     {
         "id": "la-help_category-help-game-8-title",
         "data": {
             "id": "la-help_category-help-game-8-title",
-            "text": "關於水花飛球"
+            "text": "關於夜色追逐戰"
         }
     },
     {
         "id": "la-help_category-help-game-9-text",
         "data": {
             "id": "la-help_category-help-game-9-text",
-            "text": "漂漂大亂鬥是操作移動方式各不相同的holo成員，設法讓對方隊長落水的小遊戲。\n讓對方隊長落水，或讓我方隊長衝鋒陷陣即可獲勝。\n\n可依勝負結果獲得獎勵。\n分「單人遊玩」與「多人遊玩」兩種遊玩模式。\n在「多人遊玩」模式中，最多可2人同遊。\n\n請點選漂漂大亂鬥主畫面中的［？］查看遊戲規則等詳情。\n\n▼監修\n漂漂大亂鬥採用「動物將棋」的遊戲規則。\n「動物將棋」遊戲設計及本遊戲監修：北尾まどか"
+            "text": "水花飛球是分成3隊，每隊3人，操控快艇將球射入對手球門的水上小遊戲。\n任一隊伍達到指定分數、分數歸零或限定時間歸零，遊戲即結束。\n可依隊伍排名與個人成績獲得獎勵。\n此遊戲僅支援「多人遊玩」，最多可9人同遊。\n\n請點選水花飛球主畫面中的［？］查看遊戲規則等詳情。"
         }
     },
     {
         "id": "la-help_category-help-game-9-title",
         "data": {
             "id": "la-help_category-help-game-9-title",
-            "text": "關於漂漂大亂鬥"
+            "text": "關於水花飛球"
         }
     },
     {
@@ -1613,56 +1655,98 @@
         "id": "la-help_category-help-rhythm-10-text",
         "data": {
             "id": "la-help_category-help-rhythm-10-text",
-            "text": "可在Live開始前設定Live能量。\n消耗的Live能量越多，過關Live時可獲得的獎勵與成員EXP也會提升。\n※Live能量將於過關Live時消耗。中途結束Live，將不會消耗Live能量。\n\nLive能量每45分鐘回復1次，最多可回復至10。\n亦可將Live能量飲料與鑽石轉換為Live能量。\n使用Live能量飲料與鑽石進行轉換的最高上限為99。"
+            "text": "可在樂曲商店使用音樂光碟兌換樂曲。\n已兌換的樂曲可在Live中遊玩。\n\n可透過主線關卡等方式獲得音樂光碟。"
         }
     },
     {
         "id": "la-help_category-help-rhythm-10-title",
         "data": {
             "id": "la-help_category-help-rhythm-10-title",
-            "text": "關於Live能量"
+            "text": "關於樂曲商店"
         }
     },
     {
         "id": "la-help_category-help-rhythm-11-text",
         "data": {
             "id": "la-help_category-help-rhythm-11-text",
-            "text": "多人Live最多可5人同遊。\n多人Live包含以下選單。\n\n▼多人Live選單\n・自由模式：所有玩家皆可遊玩，採隨機配對\n・進階模式：隊伍分數達一定標準後即可遊玩，會與隊伍分數相近的玩家配對\n・創建房間：僅限受邀請或輸入房間ID的玩家可遊玩\n\n多人Live的樂曲，將從每位玩家各自選擇的樂曲中抽選。\n\n此外，多人Live設有隱藏模式，開啟後將隱藏玩家名稱或個人檔案。\n※此功能不適用於私人房間。"
+            "text": "可在Live開始前設定Live能量。\n消耗的Live能量越多，過關Live時可獲得的獎勵與成員EXP也會提升。\n※Live能量將於過關Live時消耗。中途結束Live，將不會消耗Live能量。\n\nLive能量每45分鐘回復1次，最多可回復至10。\n亦可將Live能量飲料與鑽石轉換為Live能量。\n使用Live能量飲料與鑽石進行轉換的最高上限為99。"
         }
     },
     {
         "id": "la-help_category-help-rhythm-11-title",
         "data": {
             "id": "la-help_category-help-rhythm-11-title",
-            "text": "關於多人Live"
+            "text": "關於Live能量"
         }
     },
     {
         "id": "la-help_category-help-rhythm-12-text",
         "data": {
             "id": "la-help_category-help-rhythm-12-text",
-            "text": "自動Live是消耗自動票券自動遊玩Live的功能。\n在Live前的隊伍編組畫面開啟「AUTO」設定即可使用。\n\n遊玩自動Live，判定僅限專用「AUTO」，不會觸發Combo分數加成。\n判定等資訊亦不會顯示於結算畫面。\n\n※遊玩自動Live，無法達成部分成就。"
+            "text": "練習模式僅適用於「個人Live」，即使生命值歸零，仍可遊玩至Live結束。\n點擊樂曲開始畫面的「練習」按鍵即可遊玩。\n\n不會消耗Live能量，也不會儲存與套用練習模式中的遊玩紀錄。\n\n練習模式中可使用的功能如下。\nLive中可操作的功能有限，但暫停時可操作以下所有功能。\n\n▼AUTO遊玩\n可切換AUTO遊玩開啟/關閉。\n\n▼倒退/快進\n能以1秒或5秒為單位，向前後調整遊玩的位置。\n也可調整至樂曲開頭。\n\n▼設定開始與結束位置\n設定起點與終點旗標後，即可反覆練習指定區間。\n遊玩中點擊旗標圖示即可設定起點，再次點擊則可設定終點。\n也可於暫停時直接在進度條上設定旗標位置。\n\n▼輸入顯示\n開啟輸入顯示，即可在畫面上顯示點擊與長按的位置。\n\n▼調整播放速度\n可調整播放速度。播放速度設定為1.0倍以外時，將以節拍器音效取代樂曲播放。\n※節拍器音量將依Live設定的「音效音量」同步調整。"
         }
     },
     {
         "id": "la-help_category-help-rhythm-12-title",
         "data": {
             "id": "la-help_category-help-rhythm-12-title",
-            "text": "關於自動Live？"
+            "text": "關於練習模式"
         }
     },
     {
         "id": "la-help_category-help-rhythm-13-text",
         "data": {
             "id": "la-help_category-help-rhythm-13-text",
-            "text": "挑戰Live是挑戰各舞台的指定曲，並達成目標分數的Live玩法。\n達成目標分數即可過關舞台並獲得獎勵，前進至下一舞台。\n※已過關的舞台無法再次挑戰。\n\n編入各舞台設定的加成成員，即可獲得加成效果，提升隊伍分數。\n套用加成效果時，隊伍分數下方會顯示「＋加成效果值」。\n※加成效果值不會計入隊伍分數的合計數值。\n※判斷是否達成成就時，不會採計隊伍分數加上加成效果值後的數值。\n※不包含加成成員加成效果的分數，將會計入各樂曲的最高分等紀錄中。\n\n請點選挑戰Live主畫面中的［？］查看遊戲規則等詳情。"
+            "text": "多人Live最多可5人同遊。\n多人Live中含以下選單。\n\n▼多人Live選單\n・自由模式：所有玩家皆可遊玩，採隨機配對。\n・等級模式：隊伍分數達一定標準後即可遊玩，會與隊伍分數相近的玩家配對。\n・普通：創建僅限受邀請或輸入房間ID的玩家加入的房間。\n・歡樂大對決：可選擇5種模式與設定進行對戰。創建僅限受邀請或輸入房間ID的玩家加入的房間。\n\n多人Live的樂曲，將從每位玩家各自選擇的樂曲中隨機抽選。\n\n多人Live設有隱藏模式。開啟後可隱藏玩家名稱與個人檔案。\n※不適用於私人房間。"
         }
     },
     {
         "id": "la-help_category-help-rhythm-13-title",
         "data": {
             "id": "la-help_category-help-rhythm-13-title",
+            "text": "關於多人Live"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-14-text",
+        "data": {
+            "id": "la-help_category-help-rhythm-14-text",
+            "text": "自動Live是消耗自動票券自動遊玩Live的功能。\n在Live前的隊伍編組畫面開啟「AUTO」設定即可使用。\n\n遊玩自動Live，判定僅限專用「AUTO」，不會觸發Combo分數加成。\n判定等資訊亦不會顯示於結算畫面。\n\n※遊玩自動Live，無法達成部分成就。"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-14-title",
+        "data": {
+            "id": "la-help_category-help-rhythm-14-title",
+            "text": "關於自動Live"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-15-text",
+        "data": {
+            "id": "la-help_category-help-rhythm-15-text",
+            "text": "挑戰Live是挑戰各舞台的指定曲，並達成目標分數的Live玩法。\n達成目標分數即可過關舞台並獲得獎勵，前進至下一舞台。\n※已過關的關卡無法再次挑戰。\n\n編入各舞台設定的加成成員，即可獲得加成效果，提升隊伍分數。\n套用加成效果時，隊伍分數下方會顯示「＋加成效果值」。\n※加成效果值不會計入隊伍分數的合計數值。\n※判斷是否達成成就時，不會採計隊伍分數加上加成效果值後的數值。\n※不包含加成成員加成效果的分數，將會計入各樂曲的最高分等紀錄中。\n\n請點選挑戰Live主畫面中的［？］查看遊戲規則等詳情。"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-15-title",
+        "data": {
+            "id": "la-help_category-help-rhythm-15-title",
             "text": "關於挑戰Live"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-16-text",
+        "data": {
+            "id": "la-help_category-help-rhythm-16-text",
+            "text": "歡樂大對決適用於私人房間，玩家可選擇5種模式與設定進行對戰。\n除了官方譜面之外，也可遊玩創作譜面。\n\n▼5種遊玩模式\n「分數對戰」\n不受編組與技能效果影響的分數對戰。\n\n「休閒技術對戰」\n以PERFECT為最高判定標準，判定精準度最高的玩家即可獲勝。\n\n「技術對戰」\n採用比PERFECT精準度更高的PERFECT+判定，遊玩精準度最高的玩家即可獲勝。\n\n「MISS計數對戰」\n失誤最少的玩家即可獲勝。\n僅計算MISS判定次數。\n\n「生存對戰」\n保留最多生命值的玩家即可獲勝。\n當生命值歸零時，由生存時間較長的玩家獲勝。"
+        }
+    },
+    {
+        "id": "la-help_category-help-rhythm-16-title",
+        "data": {
+            "id": "la-help_category-help-rhythm-16-title",
+            "text": "歡樂大對決"
         }
     },
     {
@@ -1683,7 +1767,7 @@
         "id": "la-help_category-help-rhythm-3-text",
         "data": {
             "id": "la-help_category-help-rhythm-3-text",
-            "text": "音符是在Live中沿著軌道流動的圖示。\n當軌道上流動的音符與判定線重合時，依不同音符的操作方式進行操作，即會進行判定。\n\n判定種類分PERFECT、GREAT、GOOD、BAD、MISS，將會影響分數與Combo。\n判定為GREAT以上時，將持續累積Combo。判定為GOOD、BAD、MISS時，則會中斷Combo。\n判定為BAD、MISS時，生命值會同步減少。\n\n音符分為以下幾種。\n\n▼藍色一般音符\n需與判定線重合時點擊\n\n▼粉紅色滑動音符\n音符落下時滑動\n※當連續出現滑動音符時，可以將手指放在畫面上連續進行滑動。\n\n▼綠色長條音符\n長按音符並沿著軌跡滑動\n※長條音符到達終點時，即使沒有抓準時機放開手指，也不會影響判定。\n※長條音符途中短暫鬆開手指仍可持續，因此在需要滑動的譜面中，可以切換手指接續操作。\n\n▼黃色重音音符\n較容易出現PERFECT判定，且具特殊點擊音效的音符\n\n▼灰色音符\n開啟Live選項的節奏輔助後，反拍等節奏的一般音符將會變成灰色，有助於更準確地掌握節奏。"
+            "text": "音符是在Live中沿著軌道流動的圖示。\n當軌道上流動的音符與判定線重合時，依不同音符的操作方式進行操作，即會進行判定。\n\n判定種類分PERFECT、GREAT、GOOD、BAD、MISS，將會影響分數與Combo。\n\n此外，透過［Live設定］→［詳細設定］→［PERFECT+顯示設定］的步驟開啟「PERFECT+顯示」，即可在Live中及結算畫面顯示PERFECT+判定。\n若未進行上述設定，亦可點擊結算畫面的放大鏡圖示，開啟詳細結算畫面查看PERFECT+判定。\n\n判定為GREAT以上時，將持續累積Combo。判定為GOOD、BAD、MISS時，則會中斷Combo。\n判定為BAD、MISS時，生命值會同步減少。\n\n音符分為以下幾種。\n\n▼藍色一般音符\n需與判定線重合時點擊\n\n▼粉紅色滑動音符\n音符落下時滑動\n※當連續出現滑動音符時，可以將手指放在畫面上連續進行滑動。\n\n▼綠色長條音符\n長按音符並沿著軌跡滑動\n※長條音符到達終點時，即使沒有抓準時機放開手指，也不會影響判定。\n※長條音符途中短暫鬆開手指仍可持續，因此在需要滑動的譜面中，可以切換手指接續操作。\n\n▼黃色重音音符\n較容易出現PERFECT判定，且具特殊點擊音效的音符\n\n▼灰色音符\n開啟Live選項的節奏輔助後，反拍等節奏的一般音符將會變成灰色，有助於更準確地掌握節奏。"
         }
     },
     {
@@ -1753,28 +1837,28 @@
         "id": "la-help_category-help-rhythm-8-text",
         "data": {
             "id": "la-help_category-help-rhythm-8-text",
-            "text": "每首樂曲皆有達成獎勵。達成條件包含分數Rank、最大Combo數、Full Combo達成難易度與過關次數。"
+            "text": "技術達成率與技術分數是評量節奏遊戲技術的指標。\n\n技術分數是僅依節奏遊戲的判定結果所結算的分數，不受隊伍編組等因素影響。\n技術達成率是根據技術分數的最大值所計算出的比例（最大100.000%）\n\n透過［Live設定］→［詳細設定］→［PERFECT+顯示設定］的步驟開啟「技術達成率顯示」，即可在Live中顯示技術達成率。\n若未進行上述設定，亦可點擊結算畫面的放大鏡圖示，開啟詳細結算畫面查看技術分數與技術達成率。"
         }
     },
     {
         "id": "la-help_category-help-rhythm-8-title",
         "data": {
             "id": "la-help_category-help-rhythm-8-title",
-            "text": "關於達成獎勵"
+            "text": "關於技術達成率與技術分數"
         }
     },
     {
         "id": "la-help_category-help-rhythm-9-text",
         "data": {
             "id": "la-help_category-help-rhythm-9-text",
-            "text": "可在樂曲商店使用音樂光碟兌換樂曲。\n已兌換的樂曲可在Live中遊玩。\n\n可透過主線關卡等方式獲得音樂光碟。"
+            "text": "每首樂曲皆有達成獎勵。達成條件包含分數Rank、最大Combo數、Full Combo達成難易度與過關次數。"
         }
     },
     {
         "id": "la-help_category-help-rhythm-9-title",
         "data": {
             "id": "la-help_category-help-rhythm-9-title",
-            "text": "關於樂曲商店"
+            "text": "關於達成獎勵"
         }
     },
     {

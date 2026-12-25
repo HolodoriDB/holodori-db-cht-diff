@@ -1022,6 +1022,20 @@
         }
     },
     {
+        "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+            "text": "可兌換活動兌換所道具的徽章。\n超過有效期限後，將自動轉換為holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+        "data": {
+            "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+            "text": "活動徽章"
+        }
+    },
+    {
         "id": "la-item-event_badge-marathon_event-relay-001-all-description",
         "data": {
             "id": "la-item-event_badge-marathon_event-relay-001-all-description",
@@ -1397,6 +1411,20 @@
         "data": {
             "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
             "text": "活動徽章（莉莉華）"
+        }
+    },
+    {
+        "id": "la-item-exchange-anniv_half_comingup-description",
+        "data": {
+            "id": "la-item-exchange-anniv_half_comingup-description",
+            "text": "可兌換迎接半週年紀念兌換道具的道具。超過有效期限後，將自動轉換為Holo金幣。"
+        }
+    },
+    {
+        "id": "la-item-exchange-anniv_half_comingup-name",
+        "data": {
+            "id": "la-item-exchange-anniv_half_comingup-name",
+            "text": "迎接半週年紀念蛋糕"
         }
     },
     {
@@ -2041,6 +2069,48 @@
         "data": {
             "id": "la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name",
             "text": "水晶禮盒L"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+            "text": "迎接半週年紀念！\n可獲得自選心愛會員獎牌的禮盒。"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+            "text": "會員獎牌禮盒A"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+            "text": "迎接半週年紀念！\n可獲得自選心愛會員獎牌的禮盒。"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+            "text": "會員獎牌禮盒B"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+            "text": "迎接半週年紀念！\n可獲得自選心愛會員獎牌的禮盒。"
+        }
+    },
+    {
+        "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+        "data": {
+            "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+            "text": "會員獎牌禮盒C"
         }
     },
     {
