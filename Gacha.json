@@ -252,12 +252,6 @@
         }
     },
     {
-        "id": "gacha-member-select-261226",
-        "data": {
-            "id": "gacha-member-select-261226"
-        }
-    },
-    {
         "id": "gacha-pickup-normal-261226",
         "data": {
             "id": "gacha-pickup-normal-261226"
@@ -267,6 +261,18 @@
         "id": "gacha-pickup-select-261226",
         "data": {
             "id": "gacha-pickup-select-261226"
+        }
+    },
+    {
+        "id": "gacha-member-select-261226",
+        "data": {
+            "id": "gacha-member-select-261226"
+        }
+    },
+    {
+        "id": "gacha-rockon-270101",
+        "data": {
+            "id": "gacha-rockon-270101"
         }
     }
 ]

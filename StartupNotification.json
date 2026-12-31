@@ -608,5 +608,18 @@
             "assetId": "img_banner_full_gacha-pickup-261226",
             "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
         }
+    },
+    {
+        "id": "startup_notification-gacha-rockon-270101",
+        "data": {
+            "id": "startup_notification-gacha-rockon-270101",
+            "type": "StartupNotificationType_STARTUP_NOTIFICATION_TYPE_CONTENT",
+            "conditionGroupId": "cd-gacha-rockon-270101-banner-end",
+            "priority": 261226030,
+            "startTime": "1798729200000",
+            "endTime": "1799287199000",
+            "assetId": "img_banner_full_gacha-rockon-270101",
+            "contentStartupNotificationImageType": "StartupNotificationImageType_STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER"
+        }
     }
 ]

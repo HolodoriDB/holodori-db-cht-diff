@@ -31208,6 +31208,16 @@
         }
     },
     {
+        "group_id": "cd-gacha-rockon-270101-banner-end",
+        "number": 1,
+        "data": {
+            "groupId": "cd-gacha-rockon-270101-banner-end",
+            "number": 1,
+            "type": "ConditionType_CONDITION_TYPE_NEGATIVE_SET",
+            "resourceId1": "cd-gacha-rockon-270101-banner"
+        }
+    },
+    {
         "group_id": "cd-perm-a01-facerock-present-all_character_get",
         "number": 1,
         "data": {
@@ -32295,6 +32305,16 @@
             "resourceId1": "card-00017-5-uniq-0015-00",
             "minMaxType": "ConditionMinMaxType_CONDITION_MIN_MAX_TYPE_MIN",
             "min": "5"
+        }
+    },
+    {
+        "group_id": "cd-gacha-rockon-270101-banner",
+        "number": 1,
+        "data": {
+            "groupId": "cd-gacha-rockon-270101-banner",
+            "number": 1,
+            "type": "ConditionType_CONDITION_TYPE_GACHA_DRAW",
+            "resourceId1": "gacha-rockon-270101"
         }
     },
     {
